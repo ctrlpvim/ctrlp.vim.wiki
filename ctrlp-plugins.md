@@ -1,7 +1,15 @@
-    NeoBundle 'ctrlpvim/ctrlp.vim'
-    NeoBundle 'tyru/open-browser.vim'
-    NeoBundle 'felixSchl/ctrlp-unity3d-docs'
-    NeoBundle 'voronkovich/ctrlp-nerdtree.vim'
+1. open-brower
+
+https://github.com/tyru/open-browser.vim
+
+2. ctrlp-unity3d-docs
+
+https://github.com/felixSchl/ctrlp-unity3d-docs
+3. ctrlp-nerdtree.vim
+
+https://github.com/voronkovich/ctrlp-nerdtree.vim
+
+
     NeoBundle 'elentok/ctrlp-objects.vim'
     NeoBundle 'h14i/vim-ctrlp-buftab'
     NeoBundle 'vim-scripts/ctrlp-cmdpalette'
