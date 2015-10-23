@@ -31,3 +31,8 @@ https://github.com/tacahiroy/ctrlp-funky
     NeoBundle 'sgur/ctrlp-extensions.vim'
     NeoBundle 'FelikZ/ctrlp-py-matcher'
     NeoBundle 'JazzCore/ctrlp-cmatcher'
+
+
+- ctrlp-window
+
+https://github.com/DeaR/ctrlp-window
