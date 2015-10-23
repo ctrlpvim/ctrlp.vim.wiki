@@ -16,22 +16,62 @@ https://github.com/voronkovich/ctrlp-nerdtree.vim
 
 https://github.com/tacahiroy/ctrlp-funky
 
-    NeoBundle 'elentok/ctrlp-objects.vim'
-    NeoBundle 'h14i/vim-ctrlp-buftab'
-    NeoBundle 'vim-scripts/ctrlp-cmdpalette'
-    NeoBundle 'mattn/ctrlp-windowselector'
-    NeoBundle 'the9ball/ctrlp-gtags'
-    NeoBundle 'thiderman/ctrlp-project'
-    NeoBundle 'mattn/ctrlp-google'
-    NeoBundle 'ompugao/ctrlp-history'
-    NeoBundle 'pielgrzym/ctrlp-sessions'
+- ctrlp-objects
 
-    NeoBundle 'brookhong/k.vim'
-    NeoBundle 'mattn/ctrlp-launcher'
-    NeoBundle 'sgur/ctrlp-extensions.vim'
-    NeoBundle 'FelikZ/ctrlp-py-matcher'
-    NeoBundle 'JazzCore/ctrlp-cmatcher'
+https://github.com/elentok/ctrlp-objects.vim
 
+- ctrlp-buftab
+
+https://github.com/h14i/vim-ctrlp-buftab
+
+
+- ctrlp-cmdpalette
+
+https://github.com/vim-scripts/ctrlp-cmdpalette
+
+- ctrlp-windowselector
+
+https://github.com/mattn/ctrlp-windowselector
+
+- ctrlp-gtags
+
+https://github.com/the9ball/ctrlp-gtags
+
+- ctrlp-project
+
+https://github.com/thiderman/ctrlp-project
+
+- ctrlp-google
+
+https://github.com/mattn/ctrlp-google
+
+- ctrlp-history
+
+https://github.com/ompugao/ctrlp-history
+
+- ctrlp-sessions
+
+https://github.com/pielgrzym/ctrlp-sessions
+
+- ctrlp-k.vim
+
+https://github.com/brookhong/k.vim
+
+- ctrlp-launcher
+
+https://github.com/mattn/ctrlp-launcher
+
+- ctrlp-extensions.vim
+
+https://github.com/sgur/ctrlp-extensions.vim
+
+- ctrlp-py-matcher
+
+https://github.com/FelikZ/ctrlp-py-matcher
+
+- ctrlp-cmatcher
+
+https://github.com/JazzCore/ctrlp-cmatcher
 
 - ctrlp-window
 
