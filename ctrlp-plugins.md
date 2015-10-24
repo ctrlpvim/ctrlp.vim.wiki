@@ -76,3 +76,7 @@ https://github.com/JazzCore/ctrlp-cmatcher
 - ctrlp-window
 
 https://github.com/DeaR/ctrlp-window
+
+- ctrlp-env
+
+https://github.com/prabirshrestha/ctrlp-env
