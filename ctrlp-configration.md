@@ -106,6 +106,7 @@ if count(s:settings.plugin_groups, 'ctrlp') "{{{
     NeoBundle 'mattn/ctrlp-google'
     NeoBundle 'ompugao/ctrlp-history'
     NeoBundle 'pielgrzym/ctrlp-sessions'
+    NeoBundle 'prabirshrestha/ctrlp-env'
     NeoBundle 'tacahiroy/ctrlp-funky'
     NeoBundle 'brookhong/k.vim'
     NeoBundle 'mattn/ctrlp-launcher'
