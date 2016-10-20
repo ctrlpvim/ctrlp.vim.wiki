@@ -84,3 +84,7 @@ https://github.com/prabirshrestha/ctrlp-env
 - ctrlp-args
 
 https://github.com/kshenoy/vim-ctrlp-args
+
+- cpsm (CtrlP matcher, specialized for paths)
+
+https://github.com/nixprime/cpsm
