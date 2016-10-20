@@ -80,3 +80,7 @@ https://github.com/DeaR/ctrlp-window
 - ctrlp-env
 
 https://github.com/prabirshrestha/ctrlp-env
+
+- ctrlp-args
+
+https://github.com/kshenoy/vim-ctrlp-args
