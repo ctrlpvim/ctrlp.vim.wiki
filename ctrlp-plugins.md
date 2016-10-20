@@ -1,4 +1,4 @@
-- open-brower
+- open-browser
 
 https://github.com/tyru/open-browser.vim
 
