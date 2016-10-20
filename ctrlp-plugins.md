@@ -88,3 +88,7 @@ https://github.com/kshenoy/vim-ctrlp-args
 - cpsm (CtrlP matcher, specialized for paths)
 
 https://github.com/nixprime/cpsm
+
+- ctrlp-tjump
+
+https://github.com/ivalkeen/vim-ctrlp-tjump
