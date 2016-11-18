@@ -27,7 +27,7 @@ https://github.com/h14i/vim-ctrlp-buftab
 
 - ctrlp-cmdpalette
 
-https://github.com/vim-scripts/ctrlp-cmdpalette
+https://github.com/fisadev/vim-ctrlp-cmdpalette
 
 - ctrlp-windowselector
 
