@@ -212,3 +212,7 @@
 - ctrlp-cmatcher
 
     https://github.com/JazzCore/ctrlp-cmatcher
+
+- fruzzy
+
+    https://github.com/raghur/fruzzy
